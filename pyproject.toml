@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-card-check"
+version = "0.1.0"
+description = "A small CLI for auditing Hugging Face model cards before publication."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Edem Kebaili" }]
+keywords = ["huggingface", "model-card", "machine-learning", "cli", "lint"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+model-card-check = "model_card_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Edemckb/model-card-check"
+Issues = "https://github.com/Edemckb/model-card-check/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
