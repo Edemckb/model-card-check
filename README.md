@@ -1,8 +1,13 @@
 # model-card-check
 
+[![CI](https://github.com/Edemckb/model-card-check/actions/workflows/ci.yml/badge.svg)](https://github.com/Edemckb/model-card-check/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 `model-card-check` is a small, dependency-free CLI for reviewing Hugging Face model cards before publication.
 
 It catches missing metadata, incomplete documentation sections, placeholder text, and common discoverability issues. The output is designed for both local use and continuous integration.
+
+This is an independent community project and is not affiliated with or endorsed by Hugging Face.
 
 ## Why this exists
 
@@ -63,4 +68,3 @@ model-card-check --strict examples/README.md
 ## License
 
 MIT
-
